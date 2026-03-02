@@ -14,3 +14,19 @@ variable "zone" {
   type        = string
   default     = "us-west4-a"
 }
+
+variable "vpc_0_netname" {
+  type = string
+}
+
+variable "vpc_0_subnet_0_name" {
+
+}
+
+variable "source_range" {
+  type = string
+}
+
+variable "vpc_0_cidr_range" {
+  type = string
+}
