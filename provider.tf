@@ -1,4 +1,5 @@
 provider "google" {
-  project = "terraform-project-486219"
-  region  = "us-west1"
+  project = "ot-trek-2026"
+  region  = "us-west4"
+  zone = "us-west4-a"
 }
