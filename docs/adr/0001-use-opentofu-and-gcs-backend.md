@@ -10,6 +10,6 @@ I initially intended to run this using terraform and libvirt. The decision to mo
 The move from terraform to OpenTofu was done for ease of software management. OpenTofu is available in existing repositories on both Fedora and OpenSUSE (the distro's installed on devices supporting this project) whereas terraform looked increasingly like it would require building from source in OpenSUSE and relying on 3rd party repos in Fedora.
 
 ### Consequences
-The consequnces of moving from libvirt to Google Cloud are the Cost constraints that now restrict the project's scope and size.
+The consequences of moving from libvirt to Google Cloud are the Cost constraints that now restrict the project's scope and size.
 
 Consequences of swapping to OpenTofu primarily revolve around the fact that it is less well known.
