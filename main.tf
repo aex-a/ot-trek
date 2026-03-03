@@ -5,5 +5,5 @@ module "network" {
   vpc_0_netname             = var.vpc_0_netname
   vpc_0_subnet_0_name       = var.vpc_0_subnet_0_name
   vpc_0_source_range_0      = var.vpc_0_source_range_0
-  vpc_0_netrule_0_allow-ssh = var.vpc_0_netrule_0_allow-ssh
+  vpc_0_netrule_0_allow_ssh = var.vpc_0_netrule_0_allow_ssh
 }

@@ -35,7 +35,7 @@ variable "vpc_0_cidr_range_0" {
   description = "CIDR range for VPC 0"
 }
 
-variable "vpc_0_netrule_0_allow-ssh" {
+variable "vpc_0_netrule_0_allow_ssh" {
   type        = string
   description = "Firewall rule to allow ssh on port 22 for VPC 0"
 }

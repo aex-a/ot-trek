@@ -17,7 +17,7 @@ resource "google_compute_subnetwork" "vpc_subnet_0" {
 
 # firewall rule
 resource "google_compute_firewall" "vpc_netrule_0" {
-  name    = var.vpc_0_netrule_0_allow-ssh
+  name    = var.vpc_0_netrule_0_allow_ssh
   network = google_compute_network.vpc_net_0.name
 
   allow {
