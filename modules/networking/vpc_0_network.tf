@@ -24,7 +24,7 @@ resource "google_compute_firewall" "vpc_netrule_0" {
     protocol = "tcp"
     ports    = ["22"]
   }
-  source_ranges = [var.vpc_0_source_range_0]
+  source_ranges = var.vpc_0_source_range_0
   target_tags   = ["ssh-enabled"]
 }
 
