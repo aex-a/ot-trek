@@ -26,7 +26,7 @@ variable "vpc_0_subnet_0_name" {
 }
 
 variable "vpc_0_source_range_0" {
-  type        = string
+  type        = list(string)
   description = "Source ip or range for VPC 0"
 }
 

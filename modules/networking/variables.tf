@@ -1,13 +1,6 @@
 variable "region_0" {
   description = "target region"
   type        = string
-  default     = "us-west4"
-}
-
-variable "zone_0" {
-  description = "target zone"
-  type        = string
-  default     = "us-west4-a"
 }
 
 variable "vpc_0_netname" {
@@ -21,7 +14,7 @@ variable "vpc_0_subnet_0_name" {
 }
 
 variable "vpc_0_source_range_0" {
-  type        = string
+  type        = list(string)
   description = "Source ip or range for VPC 0"
 }
 
