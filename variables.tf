@@ -3,39 +3,39 @@ variable "project_id" {
   type        = string
 }
 
-variable "region_0" {
+variable "region" {
   description = "target region"
   type        = string
   default     = "us-west4"
 }
 
-variable "zone_0" {
+variable "zone" {
   description = "target zone"
   type        = string
   default     = "us-west4-a"
 }
 
-variable "vpc_0_netname" {
+variable "vpc_name" {
   type        = string
-  description = "VPC name for VPC 0"
+  description = "VPC name"
 }
 
-variable "vpc_0_subnet_0_name" {
+variable "vpc_subnet_name" {
   type        = string
-  description = "Subnet name for subnet 0"
+  description = "Subnet name"
 }
 
-variable "vpc_0_source_range_0" {
+variable "vpc_source_range" {
   type        = list(string)
-  description = "Source ip or range for VPC 0"
+  description = "Source ip or range"
 }
 
-variable "vpc_0_cidr_range_0" {
+variable "vpc_cidr_range" {
   type        = string
-  description = "CIDR range for VPC 0"
+  description = "CIDR range"
 }
 
-variable "vpc_0_netrule_0_allow_ssh" {
+variable "vpc_rule_allow_ssh" {
   type        = string
-  description = "Firewall rule to allow ssh on port 22 for VPC 0"
+  description = "Firewall rule to allow ssh on port 22 for a VPC"
 }
