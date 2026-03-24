@@ -3,27 +3,27 @@ variable "region" {
   type        = string
 }
 
-variable "vpcnetname" {
+variable "vpc_name" {
   type        = string
-  description = "VPC name for VPC 0"
+  description = "VPC name"
 }
 
-variable "vpcsubnetname" {
+variable "vpc_subnet_name" {
   type        = string
-  description = "Subnet name for subnet 0"
+  description = "Subnet name for subnet"
 }
 
-variable "vpcsource_range" {
+variable "vpc_source_range" {
   type        = list(string)
-  description = "Source ip or range for VPC 0"
+  description = "Source ip or range"
 }
 
-variable "vpccidr_range" {
+variable "vpc_cidr_range" {
   type        = string
-  description = "CIDR range for VPC 0"
+  description = "CIDR range"
 }
 
-variable "vpcnetruleallow_ssh" {
+variable "vpc_rule_allow_ssh" {
   type        = string
-  description = "Firewall rule to allow ssh on port 22 for VPC 0"
+  description = "Firewall rule to allow ssh on port 22"
 }
