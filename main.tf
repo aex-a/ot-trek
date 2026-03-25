@@ -7,3 +7,11 @@ module "network" {
   vpc_source_range   = var.vpc_source_range
   vpc_rule_allow_ssh = var.vpc_rule_allow_ssh
 }
+
+module "compute" {
+  source = "./modules/compute"
+
+  zone      = var.zone
+  vpc_id    = module.network.vpc_id
+  subnet_id = module.network.subnet_id
+}
